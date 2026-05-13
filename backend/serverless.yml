@@ -8,7 +8,7 @@ provider:
   httpApi:
     cors:
       allowedOrigins:
-        - http://localhost:3000
+        - https://serverless-phone-verification.vercel.app
 
       allowedHeaders:
         - Content-Type
@@ -29,6 +29,7 @@ provider:
     TWILIO_ACCOUNT_SID: ${env:TWILIO_ACCOUNT_SID}
     TWILIO_AUTH_TOKEN: ${env:TWILIO_AUTH_TOKEN}
     TWILIO_VERIFY_SERVICE_SID: ${env:TWILIO_VERIFY_SERVICE_SID}
+    CLIENT_URL: ${env:CLIENT_URL}
 
 functions:
   api:
