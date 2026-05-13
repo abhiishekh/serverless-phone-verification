@@ -15,7 +15,7 @@
 **A production-ready, serverless phone verification system built as a full-stack assignment.**  
 JWT authentication · Twilio OTP delivery · AWS Lambda backend · Next.js + shadcn/ui frontend
 
-[Live Demo](https://your-demo-link.vercel.app) · [API Docs](#-api-reference) · [Report Bug](https://github.com/abhiishekh/phone-verification-system/issues)
+[Live Demo](https://serverless-phone-verification.vercel.app) · [API Docs](#-api-reference) · [Report Bug](https://github.com/abhiishekh/phone-verification-system/issues)
 
 </div>
 
